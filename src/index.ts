@@ -1,2 +1,2 @@
 export * from "./parser/RSPQLParser";
-export * from "./isomprphism/RSPQLIsomorphism";
+export * from "./reuse/RSPQLQueryReuseChecker";

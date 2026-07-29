@@ -1,7 +1,7 @@
 {
-    "name": "rspql-query-isomorphism",
+    "name": "rspql-query-reuse-checker",
     "version": "2.0.0",
-    "description": "A library to determine isomorphism relation between two RSPQL queries. ",
+    "description": "A conservative RSP-QL query reuse checker for identifying when an existing continuous-query execution can be shared with another query.",
     "main": "dist/index.js",
     "scripts": {
         "build": "npx tsc",
@@ -10,9 +10,11 @@
         "lint:ts": "eslint . --ext ts --report-unused-disable-directives --max-warnings 0"
     },
     "keywords": [
-        "RSPQL",
-        "Query",
-        "Isomorphism"
+        "RSP-QL",
+        "RDF stream processing",
+        "continuous query",
+        "query reuse",
+        "query sharing"
     ],
     "author": "Kushagra Singh Bisen",
     "license": "ISC",

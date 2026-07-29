@@ -1,6 +1,6 @@
 cff-version: 1.1.0
 message: "If you use this software, please cite it as below."
-title: RSPQL Query Isomorphism
+title: RSP-QL Query Reuse Checker
 version: 0.1.0
 doi: 10.5281/zenodo.15544477
 date-released: 2025-05-29
@@ -10,4 +10,4 @@ authors:
     nicknames: Kush 
     affiliation: UGent - imec, Ghent, Belgium
     orcid : https://orcid.org/0000-0003-0950-6043
-repository-code: https://github.com/SolidLabResearch/rspql-query-isomorphism
+repository-code: https://github.com/SolidLabResearch/rspql-query-reuse-checker

@@ -11,5 +11,5 @@
     "skipLibCheck": true /* Skip type checking all .d.ts files. */,
     "declaration": true
   },
-  "include": ["./src", "src/isomprphism/RSPQLIsomorphism.test.ts"]
+  "include": ["./src", "src/reuse/RSPQLQueryReuseChecker.test.ts"]
 }
